@@ -3,13 +3,32 @@ title: "Array Based Patterns"
 ---
 
 
+Array is a contiguous block of memory.
+
+
 Array based problems can be majorly divided into the followng patterns: 
 
 
 ### Two pointers
 
     1. Opposite direction, dependent
-        1. Two Sum
+
+        ```java
+        left = 0 ; right = arr.length-1
+        while(left < right){
+        	// calculate using left and right 
+        	if(meets target){
+        		return 
+        	}
+        	if(target >){
+        		right--
+        	}else{
+        		left++
+        	}
+        }
+        ```
+
+        1. Two Sum(with sorted array)
         2. 3 Sum
         3. Container with most water
     2. Independently moving
